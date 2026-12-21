@@ -1,0 +1,208 @@
+{
+  "scope": "port-only source snapshot; not a buildable project and no APK",
+  "snapshot": "1.0.0-rc.4",
+  "android_source_baseline": "26c1815acf788d2135deb5c43030a7c62796beb0",
+  "upstream": "etnAtker/FRU-Sim add-y-kb (1.7.1)",
+  "upstream_revision": "1130c95275efa6d4af04cc93546138950b4501dd",
+  "upstream_assets_or_files_included": false,
+  "manifest_license": "MIT",
+  "files": {
+    ".gitignore": {
+      "license": "MIT",
+      "source": "Explicit publication allowlist",
+      "sha256": "9d03ac22243b321124a290a57addc2fb34a825a518e3c34ab0892a4e60684beb"
+    },
+    "CHANGELOG.md": {
+      "license": "MIT",
+      "source": "Android port release documentation and licensing",
+      "sha256": "798d373d72d46143c514e972da9df9872bb4ae9fe4ed2739ecf6b7d0a6d0eeb0"
+    },
+    "LICENSE": {
+      "license": "MIT",
+      "source": "Android port release documentation and licensing",
+      "sha256": "0ed53c0407a924264815fca329fad5a2b94c6c281cea444d0241d9315324a165"
+    },
+    "NOTICE.md": {
+      "license": "MIT",
+      "source": "Android port release documentation and licensing",
+      "sha256": "f68496f24d448467bfc6ffb2350528edf7c06f123fd111fd1b8aaf33f28e9226"
+    },
+    "README.md": {
+      "license": "MIT",
+      "source": "Android port release documentation and licensing",
+      "sha256": "8ed1bc989f173d1181b8c3f4ce3dec240075fd532c9dfd73b1f404d45fbeda8c"
+    },
+    "assets/common/fonts/fru-cjk/FRU-CJK-UI.otf": {
+      "license": "OFL-1.1",
+      "source": "Noto Sans CJK SC 2.004, renamed UI subset; see OFL.txt",
+      "sha256": "f5fe3a3bc15fc6fb83e8aa0bccf9aba4db7a48dbfe9f593a941d206ad1e71e74"
+    },
+    "assets/common/fonts/fru-cjk/OFL.txt": {
+      "license": "OFL-1.1",
+      "source": "Noto Sans CJK SC 2.004, renamed UI subset; see OFL.txt",
+      "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2"
+    },
+    "scenes/mobile/fonts/bold.tres": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "b47e42090fef511e57c07fa989f340a1da325dc1",
+      "sha256": "8189ee44c5e51fa064a5d784d501a838eada5dacefe93be9b4f32773a0fd658a"
+    },
+    "scenes/mobile/fonts/bold_condensed.tres": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "b47e42090fef511e57c07fa989f340a1da325dc1",
+      "sha256": "6484b3e4633a5caef6eb33bcf23d12f3b3bfe2cfcb8a8f8e0250d8d8498c02a3"
+    },
+    "scenes/mobile/fonts/bold_condensed_italic.tres": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "b47e42090fef511e57c07fa989f340a1da325dc1",
+      "sha256": "ad69cd320e880f00fcab1f071a40840a3e9e175253d04ee38b2f1fc53bd5558d"
+    },
+    "scenes/mobile/fonts/bold_italic.tres": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "b47e42090fef511e57c07fa989f340a1da325dc1",
+      "sha256": "dec69860d62f089723f4d3ba50da23e4f496976c9d47ac567685ab1502ff7dbc"
+    },
+    "scenes/mobile/fonts/condensed.tres": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "b47e42090fef511e57c07fa989f340a1da325dc1",
+      "sha256": "04733c9f7c5338c56ae82d6b2a144346f1d619806c07448084311f0575f17fd9"
+    },
+    "scenes/mobile/fonts/condensed_italic.tres": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "b47e42090fef511e57c07fa989f340a1da325dc1",
+      "sha256": "bf3d35bac5fd2bd01f66c3a11c0683534cd9ef28decf8267a0b5f78689e29d39"
+    },
+    "scenes/mobile/fonts/semibold.tres": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "b47e42090fef511e57c07fa989f340a1da325dc1",
+      "sha256": "85e8e9f80080d55ec1006b1433328d7687d827dd93c5a1526fd2e1d8e03caf37"
+    },
+    "scenes/mobile/fonts/semibold_italic.tres": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "b47e42090fef511e57c07fa989f340a1da325dc1",
+      "sha256": "f71ce575a423d1dee9391684850b76b02b8b0b6b43b7d26ec03a431ea45eba04"
+    },
+    "scenes/mobile/intervene_icon.svg": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "3ba72fe07de2455952d6be7d7aad6699195ef4e7",
+      "sha256": "18db5e0cd9b6fa7d03b131839b55444ee45a34250e7a71d8a90b7dd7401e86a6"
+    },
+    "scenes/mobile/mobile_boss_target.gd": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "eb4e5b2f0fe11e08900895a9c0238b98619837c4",
+      "sha256": "1c1a73816e5e68fb4fcb5c8efa76ba41f816bc7b68667cb2e901df63b36ae877"
+    },
+    "scenes/mobile/mobile_graphics.gd": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "969c5d4580ccca1e4a137d80d7981b1f4168711f",
+      "sha256": "dc70ce672d15db05910f1ca2ba1692be95fb4b495f1622840b898ba233c5d3b1"
+    },
+    "scenes/mobile/mobile_hud.gd": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "d0e9fee96b6d4a0c435d094a170a28cf565943c6",
+      "sha256": "60f5aab1d926fd0ee98fa5d296a12b3a2633f64837f8903bf2afed8a2e2ad7db"
+    },
+    "scenes/mobile/mobile_joystick.gd": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "d0e9fee96b6d4a0c435d094a170a28cf565943c6",
+      "sha256": "7042afcb9b369f97b32cbbf1c56a52d7e3a2528b65062f95401ba16883a989b3"
+    },
+    "scenes/mobile/mobile_performance.gd": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "969c5d4580ccca1e4a137d80d7981b1f4168711f",
+      "sha256": "cf48a615de7346acf86eb2b66252060cd2e734bad604634040f00489abfffff1"
+    },
+    "scenes/mobile/mobile_settings.gd": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "d0e9fee96b6d4a0c435d094a170a28cf565943c6",
+      "sha256": "9c2c625fefa53173147161afeef75ca95a6f3be72f958ecaab30a06b2d6037b7"
+    },
+    "scenes/mobile/mobile_touch.gd": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "d0e9fee96b6d4a0c435d094a170a28cf565943c6",
+      "sha256": "3c5ead705277a3fcf5768cfaaa62244c1b73ba7eb39b4427ff2c923fbd71babf"
+    },
+    "scenes/mobile/mobile_zh.gd": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "ff6dbdfd4ddeef989aeba07e3bdf86d5fcdc6e06",
+      "sha256": "60a5718b9edd9022eefadbbd5a504afc6983511af16edeeaee84a043e4e85ccf"
+    },
+    "tools/audit_project.py": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "4efdc439a128e7697982bf743b11e346b1bfae7a",
+      "sha256": "0726ecfe696af6509d511839889fe0a191a346aea7771d95f1b957282b5139a4"
+    },
+    "tools/check_headless_smoke.py": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "d962343cb703ec3a0a1026c3a63f57f39036e30a",
+      "sha256": "c7e51869ad6ae3a1996ccee1fff485246639c4bc26a07381800093cc96d1496a"
+    },
+    "tools/mobile_ui_smoke.gd": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "c9254ea487d5544d0296d0581468e47c27ca114e",
+      "sha256": "56953e833d587f6868ea941eb9a304f12edb2d4f933e1c39f091d0075bc7b13e"
+    },
+    "tools/optimize_geometry.py": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "54ee12b43c3b70c0d2a58622b15fec4792dc4a2a",
+      "sha256": "817eea8790bb3fb60fbfeef534c5cf4d6837ca3cbc64afe1446c8e79427ec381"
+    },
+    "tools/optimize_resources.py": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "daee8f1fdde03cbb3e7e7210136acaafd497f117",
+      "sha256": "9be088d0108bcc1af27d148283bbd72929701e8a8f661531364e947d428f7012"
+    },
+    "tools/prepare_chinese_font.sh": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "969c5d4580ccca1e4a137d80d7981b1f4168711f",
+      "sha256": "bedaef50e75396424895fa8fb0dca708f594ea4c2fb757169d042cd664d30485"
+    },
+    "tools/replace_legacy_fonts.py": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "b47e42090fef511e57c07fa989f340a1da325dc1",
+      "sha256": "79e821a6e02f500596782c043f6ebd317db16153aa80244429e0b6a2d31209a0"
+    },
+    "tools/subset_chinese_font.py": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "969c5d4580ccca1e4a137d80d7981b1f4168711f",
+      "sha256": "ae3bbd25edb7c22d086b4a81a006e3e3fbc30fcd5fc91064843912677fe9d90b"
+    },
+    "tools/test_mobile_focused.sh": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "1ad858fa00aadf5877ff5db6974c9f8b57fc6512",
+      "sha256": "3ef9889f33d23977a40e3a934176780638af310d8d853bb6e0f81896a62ca972"
+    },
+    "tools/verify_render_optimization.py": {
+      "license": "MIT",
+      "source": "Android port contribution",
+      "first_added_commit": "c980fab00488b5680f11b96249b418928e14af9a",
+      "sha256": "f92744961d2b6039b8dc72d53b8064442dbde6e140533ca48579aacbed005dc6"
+    }
+  }
+}
