@@ -6,4 +6,4 @@
 
 [下载安卓版（ARM64）](https://github.com/fjNight2002/frusim-android-public/releases/tag/v1.0.0-rc.4)
 
-网页版可以访问：[url=https://frusim-invite-5693f7f0.frusim-friend-f8u-u.workers.dev/join#G0fVpVAKGc1RZBQooSIJnTwNPBuE-rJbQAVXppbCxQk]网页版[/url]
+网页版可以访问：[网页版](https://frusim-invite-5693f7f0.frusim-friend-f8u-u.workers.dev/join#G0fVpVAKGc1RZBQooSIJnTwNPBuE-rJbQAVXppbCxQk)
