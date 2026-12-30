@@ -1,7 +1,7 @@
 {
-  "scope": "port-only source snapshot; not a buildable project and no APK",
-  "snapshot": "1.0.0-rc.4",
-  "android_source_baseline": "26c1815acf788d2135deb5c43030a7c62796beb0",
+  "scope": "original Android port contributions, documentation and separately licensed font",
+  "snapshot": "1.0.0-rc.5",
+  "android_source_baseline": "7623efe48254a1fcb3757af8a2358aa5586c981a",
   "upstream": "etnAtker/FRU-Sim add-y-kb (1.7.1)",
   "upstream_revision": "1130c95275efa6d4af04cc93546138950b4501dd",
   "upstream_assets_or_files_included": false,
@@ -10,12 +10,12 @@
     ".gitignore": {
       "license": "MIT",
       "source": "Explicit publication allowlist",
-      "sha256": "9d03ac22243b321124a290a57addc2fb34a825a518e3c34ab0892a4e60684beb"
+      "sha256": "fafee2b1e9590014204c72b0070cb8e9d62e6f74f43c5f821b22d6349563f405"
     },
     "CHANGELOG.md": {
       "license": "MIT",
       "source": "Android port release documentation and licensing",
-      "sha256": "798d373d72d46143c514e972da9df9872bb4ae9fe4ed2739ecf6b7d0a6d0eeb0"
+      "sha256": "d84ec3acda24b966a42f07a29de0a830a09cb312b5eb856a577a0cd0eb633def"
     },
     "LICENSE": {
       "license": "MIT",
@@ -30,7 +30,7 @@
     "README.md": {
       "license": "MIT",
       "source": "Android port release documentation and licensing",
-      "sha256": "8ed1bc989f173d1181b8c3f4ce3dec240075fd532c9dfd73b1f404d45fbeda8c"
+      "sha256": "81ea5d1ace691bc9edb7e2fb132451411179a604b0068c3c5e146b9a719d99f0"
     },
     "assets/common/fonts/fru-cjk/FRU-CJK-UI.otf": {
       "license": "OFL-1.1",
@@ -96,6 +96,11 @@
       "first_added_commit": "3ba72fe07de2455952d6be7d7aad6699195ef4e7",
       "sha256": "18db5e0cd9b6fa7d03b131839b55444ee45a34250e7a71d8a90b7dd7401e86a6"
     },
+    "scenes/mobile/mmw_tower_assignment.gd": {
+      "license": "MIT",
+      "source": "Original MMW first-wing tower assignment",
+      "sha256": "d52d8626cd478e6cc95d5824c8ce234a50ca74ea3f8d7de5e95874e06edf9383"
+    },
     "scenes/mobile/mobile_boss_target.gd": {
       "license": "MIT",
       "source": "Android port contribution",
@@ -160,7 +165,7 @@
       "license": "MIT",
       "source": "Android port contribution",
       "first_added_commit": "c9254ea487d5544d0296d0581468e47c27ca114e",
-      "sha256": "56953e833d587f6868ea941eb9a304f12edb2d4f933e1c39f091d0075bc7b13e"
+      "sha256": "0a6a90df955123533c89769e1c250c7f5271385312a5235bab0e5ce5472daca3"
     },
     "tools/optimize_geometry.py": {
       "license": "MIT",

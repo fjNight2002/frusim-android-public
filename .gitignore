@@ -22,6 +22,7 @@
 !/scenes/mobile/mobile_hud.gd
 !/scenes/mobile/mobile_joystick.gd
 !/scenes/mobile/mobile_performance.gd
+!/scenes/mobile/mmw_tower_assignment.gd
 !/scenes/mobile/mobile_settings.gd
 !/scenes/mobile/mobile_touch.gd
 !/scenes/mobile/mobile_zh.gd

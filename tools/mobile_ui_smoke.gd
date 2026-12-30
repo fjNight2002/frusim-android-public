@@ -577,8 +577,24 @@ func test_p5_towers(hud) -> void:
 		var second_st: Vector3 = seq.party["t2"].target
 		check(first_mt.normalized().is_equal_approx(second_mt.normalized()) and first_st.normalized().is_equal_approx(second_st.normalized()), "P5 MMW tanks keep their directions during swap")
 		check(second_mt.length() > second_st.length() if dark_first else second_mt.length() < second_st.length(), "P5 MMW MT baits the second near or far buster")
-		check(seq.party["m1"].target.z < 0.0 and seq.party["m2"].target.z < 0.0
-			and seq.party["r1"].target.z > 0.0 and seq.party["r2"].target.z > 0.0, "P5 MMW D12 left and D34 right")
+	# From the user's clears, not the implementation: relative to the first
+	# tower at south, D1/D2 take NW for light and NE for dark. Tower 2 may
+	# appear on either side, and the entire arena may be rotated.
+	for rotation in [0.0, 120.0, 240.0]:
+		seq.arena_rotation_deg = rotation
+		for dark_first in [false, true]:
+			seq.dark_first = dark_first
+			for second_is_ne in [false, true]:
+				seq.ne_tower = second_is_ne
+				seq.move_pos_2()
+				for role in ["m1", "m2", "r1", "r2"]:
+					var takes_right: bool = dark_first == (role in ["m1", "m2"])
+					var correct_tower := Vector2(8.3, 14.38 if takes_right else -14.38)
+					var destination: Vector3 = seq.party[role].target
+					var relative := Vector2(destination.x, destination.z).rotated(-deg_to_rad(rotation))
+					check(relative.distance_to(correct_tower) < 8.7,
+						"P5 clear towers role=%s dark=%s rotation=%s secondNE=%s" % [role, dark_first, rotation, second_is_ne])
+
 	hud.open_settings()
 	hud.settings.values["P5PRStratSelectButton"] = 0
 	hud.settings.apply(true)
